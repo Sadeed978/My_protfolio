@@ -38,14 +38,14 @@ const Portfolio = () => {
               Sadeed Ahmad
             </h1>
             <p className="text-2xl md:text-3xl text-slate-300 font-light mb-6">
-              Modern & Minimal <span className="text-cyan-400 font-semibold">MERN Stack Developer</span>
+               <span className="text-cyan-400 font-semibold">MERN Stack Developer</span>
             </p>
 
             {/* List style like the demo pic */}
             <div className="space-y-3 mb-10 text-slate-400">
               <div className="flex items-center gap-2">
                 <span className="w-2 h-2 bg-cyan-400 rounded-full shadow-[0_0_8px_cyan]"></span>
-                <p>Full-Stack Web Architect</p>
+                <p>Full-Stack Web devloper</p>
               </div>
               <div className="flex items-center gap-2">
                 <span className="w-2 h-2 bg-cyan-400 rounded-full shadow-[0_0_8px_cyan]"></span>
@@ -61,7 +61,7 @@ const Portfolio = () => {
                 Let's Talk
               </a>
               <a
-                href="#"
+                href="https://docs.google.com/document/d/1XrjTc7ia-pBzk9Yz8gq_XIEEdY3uQympUYlo1d10ADs/edit?usp=sharing"
                 className="text-slate-100 hover:text-cyan-400 font-semibold flex items-center gap-2 transition-colors border-b border-transparent hover:border-cyan-400"
               >
                 Download Resume
@@ -133,7 +133,8 @@ const Portfolio = () => {
           {/* Project 1: AssetsVerse */}
           <div className="group bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 hover:border-cyan-400/50 transition">
             <div className="h-48 bg-slate-700 overflow-hidden flex items-center justify-center text-slate-500 italic">
-              [AssetsVerse Preview]
+              <img src="/src/assets/Screenshot(624).jpg" alt="AssetsVerse Preview" />
+              
             </div>
             <div className="p-6">
               <h3 className="text-2xl font-bold mb-2">AssetsVerse</h3>
@@ -150,7 +151,8 @@ const Portfolio = () => {
           {/* Project 2: Movie World */}
           <div className="group bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 hover:border-cyan-400/50 transition">
             <div className="h-48 bg-slate-700 overflow-hidden flex items-center justify-center text-slate-500 italic">
-              [Movie World Preview]
+               <img src="/src/assets/Screenshot(623).jpg" alt="AssetsVerse Preview" />
+              
             </div>
             <div className="p-6">
               <h3 className="text-2xl font-bold mb-2">Movie World</h3>
