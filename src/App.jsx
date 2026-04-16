@@ -1,4 +1,7 @@
 import React from 'react';
+import assetsPreview from './assets/assetsverse-preview.png';
+import crazystreamPreview from './assets/crazystream-preview.png';
+import moviePreview from './assets/movie-world-preview.png';
 
 const Portfolio = () => {
   return (
@@ -38,13 +41,13 @@ const Portfolio = () => {
               Sadeed Ahmad
             </h1>
             <p className="text-2xl md:text-3xl text-slate-300 font-light mb-6">
-               <span className="text-cyan-400 font-semibold">Full-Stack MERN & Next.js Developer</span>
+              <span className="text-cyan-400 font-semibold">Full-Stack MERN & Next.js Developer</span>
             </p>
 
             <div className="space-y-3 mb-10 text-slate-400">
               <div className="flex items-center gap-2">
                 <span className="w-2 h-2 bg-cyan-400 rounded-full shadow-[0_0_8px_cyan]"></span>
-                <p>Specializing in AI-driven Web Solutions</p>
+                <p>Specializing in AI-powered Web Solutions</p>
               </div>
               <div className="flex items-center gap-2">
                 <span className="w-2 h-2 bg-cyan-400 rounded-full shadow-[0_0_8px_cyan]"></span>
@@ -60,7 +63,7 @@ const Portfolio = () => {
                 Let's Talk
               </a>
               <a
-                href="https://drive.google.com/file/d/12IQy_m9TMw7bB9R0Z40mTl7KeESncco-/view?usp=sharing"
+                href="https://drive.google.com/file/d/1NjgHAGshEAMfB_zD6SpHbGQVaiinzb8F/view?usp=sharing"
                 target="_blank"
                 className="text-slate-100 hover:text-cyan-400 font-semibold flex items-center gap-2 transition-colors border-b border-transparent hover:border-cyan-400"
               >
@@ -127,14 +130,14 @@ const Portfolio = () => {
       {/* 5. PROJECTS */}
       <section id="projects" className="py-24 px-6 max-w-6xl mx-auto">
         <h2 className="text-3xl font-bold mb-12">Featured Projects</h2>
-        <div className="grid lg:grid-cols-2 gap-8">
-          
+        <div className="grid lg:grid-cols-3 gap-8">
+
           {/* NEW Project 1: CrazyStream */}
           <div className="group bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 hover:border-cyan-400/50 transition flex flex-col">
             <div className="h-64 bg-slate-950 overflow-hidden relative">
               {/* Add your CrazyStream screenshot here */}
               <div className="absolute inset-0 flex items-center justify-center text-cyan-400/20 font-bold text-4xl">CRAZYSTREAM</div>
-              <img src="/api/placeholder/600/400" alt="CrazyStream Preview" className="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition duration-500" />
+              <img src={crazystreamPreview} alt="CrazyStream Preview" className="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition duration-500" />
             </div>
             <div className="p-6 flex-grow flex flex-col">
               <div className="flex justify-between items-start mb-2">
@@ -156,7 +159,7 @@ const Portfolio = () => {
           {/* Project 2: AssetsVerse */}
           <div className="group bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 hover:border-cyan-400/50 transition flex flex-col">
             <div className="h-64 bg-slate-950 overflow-hidden relative">
-               <img src="/api/placeholder/600/400" alt="AssetsVerse Preview" className="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition" />
+              <img src={assetsPreview} alt="AssetsVerse Preview" className="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition" />
             </div>
             <div className="p-6 flex-grow flex flex-col">
               <h3 className="text-2xl font-bold mb-2">AssetsVerse</h3>
@@ -168,6 +171,38 @@ const Portfolio = () => {
               </div>
               <div className="mt-auto">
                 <a href="https://assetsverse-client.web.app/" target="_blank" rel="noreferrer" className="text-cyan-400 font-bold hover:underline">Live Demo →</a>
+              </div>
+            </div>
+          </div>
+          <div className="group bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 hover:border-cyan-400/50 transition flex flex-col">
+            <div className="h-64 bg-slate-950 overflow-hidden relative">
+              <img
+                src={moviePreview}
+                alt="Movie World Preview"
+                className="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition"
+              />
+            </div>
+            <div className="p-6 flex-grow flex flex-col">
+              <h3 className="text-2xl font-bold mb-2">Movie World</h3>
+              <p className="text-slate-400 text-sm mb-4">
+                A personalized movie exploration platform where users can discover, add favorites, and manage a private watchlist. Features secure authentication and real-time data updates.
+              </p>
+              <div className="flex flex-wrap gap-2 mb-6">
+                {['React', 'Firebase', 'Tailwind', 'Swiper', 'AOS'].map(t => (
+                  <span key={t} className="text-[10px] bg-slate-900 px-2 py-1 rounded border border-slate-600">
+                    {t}
+                  </span>
+                ))}
+              </div>
+              <div className="mt-auto">
+                <a
+                  href="https://movie-world-client.web.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-cyan-400 font-bold hover:underline"
+                >
+                  Live Demo →
+                </a>
               </div>
             </div>
           </div>
